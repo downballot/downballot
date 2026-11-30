@@ -53,11 +53,14 @@ github.com/go-openapi/swag v0.19.14/go.mod h1:QYRuS/SOXUCsnplDa677K7+DxSOj6IPNl/
 github.com/go-sql-driver/mysql v1.8.1 h1:LedoTUt/eveggdHS9qUFC1EFSa8bU2+1pZjSRpvNJ1Y=
 github.com/go-sql-driver/mysql v1.8.1/go.mod h1:wEBSXgmK//2ZFJyE+qWnIsVGmvmEKlqwuVSjsCm7DZg=
 github.com/golang/glog v0.0.0-20160126235308-23def4e6c14b/go.mod h1:SBH7ygxi8pfUlaOkMMuAQtPIUF8ecWP5IEl/CR7VP2Q=
+github.com/golang/groupcache v0.0.0-20190702054246-869f871628b6 h1:ZgQEtGgCBiWRM39fZuwSd1LwSqqSW0hOdXCYYDX0R3I=
 github.com/golang/groupcache v0.0.0-20190702054246-869f871628b6/go.mod h1:cIg4eruTrX1D+g88fzRXU5OdNfaM+9IcxsU14FzY7Hc=
 github.com/golang/mock v1.1.1/go.mod h1:oTYuIxOrZwtPieC+H1uAHpcLFnEyAGVDL/k47Jfbm0A=
 github.com/golang/protobuf v1.2.0/go.mod h1:6lQm79b+lXiMfvg/cZm0SGofjICqVBUtrP5yJMmIC1U=
 github.com/golang/protobuf v1.3.1/go.mod h1:6lQm79b+lXiMfvg/cZm0SGofjICqVBUtrP5yJMmIC1U=
 github.com/google/go-cmp v0.3.0/go.mod h1:8QqcDgzrUqlUb/G2PQTWiueGozuR1884gddMywk6iLU=
+github.com/google/go-cmp v0.6.0 h1:ofyhxvXcZhMsU5ulbFiLKl/XBFqE1GSq7atu8tAmTRI=
+github.com/google/go-cmp v0.6.0/go.mod h1:17dUlkBOakJ0+DkrSSNjCkIjxS6bF9zb3elmeNGIjoY=
 github.com/google/gofuzz v1.0.0/go.mod h1:dBl0BpW6vV/+mYPU4Po3pmUjxk6FQPldtuIdl/M65Eg=
 github.com/google/pprof v0.0.0-20250317173921-a4b03ec1a45e h1:ijClszYn+mADRFY17kjQEVQ1XRhq2/JR1M3sGqeJoxs=
 github.com/google/pprof v0.0.0-20250317173921-a4b03ec1a45e/go.mod h1:boTsfXsheKC2y+lKOCMpSfarhxDeIzfZG1jqGcPl3cA=
@@ -114,6 +117,7 @@ github.com/sendgrid/rest v2.6.9+incompatible h1:1EyIcsNdn9KIisLW50MKwmSRSK+ekuei
 github.com/sendgrid/rest v2.6.9+incompatible/go.mod h1:kXX7q3jZtJXK5c5qK83bSGMdV6tsOE70KbHoqJls4lE=
 github.com/sendgrid/sendgrid-go v3.16.1+incompatible h1:zWhTmB0Y8XCDzeWIm2/BIt1GjJohAA0p6hVEaDtHWWs=
 github.com/sendgrid/sendgrid-go v3.16.1+incompatible/go.mod h1:QRQt+LX/NmgVEvmdRw0VT/QgUn499+iza2FnDca9fg8=
+github.com/sergi/go-diff v1.1.0 h1:we8PVUC3FE2uYfodKH/nBHMSetSfHDR6scGdBi+erh0=
 github.com/sergi/go-diff v1.1.0/go.mod h1:STckp+ISIX8hZLjrqAeVduY0gWCT9IjLuqbuNXdaHfM=
 github.com/stretchr/objx v0.1.0/go.mod h1:HFkY916IF+rwdDfMAkV7OtwuqBVzrE8GR6GFx+wExME=
 github.com/stretchr/testify v1.2.2/go.mod h1:a8OnRcib4nhh0OaRAV+Yts87kKdq0PP7pXfy6kDkUVs=
@@ -128,8 +132,8 @@ github.com/tekkamanendless/gormslog v0.1.1 h1:dxZxgp8eAEjYmsZkfkiwAeQagjsADM+ULX
 github.com/tekkamanendless/gormslog v0.1.1/go.mod h1:WgcjRHJx2jt10rbUM8iBRuF+k1raKK+JK1uRtCJ/nuE=
 github.com/tekkamanendless/httperror v1.0.1 h1:lKf7qlWcb6Khdxj8ZY3H2GdBX30+J1ACMNgb8jnNr8Y=
 github.com/tekkamanendless/httperror v1.0.1/go.mod h1:tYTDnOTP2Av5x3e2CUf9t671QPMIJvgS/8ErXGQ4pK0=
-github.com/tekkamanendless/restapiclient v0.1.1 h1:l9bHkjox3YY0bP7zChHxC1aPnF6TAi+sYwwndtQSBqo=
-github.com/tekkamanendless/restapiclient v0.1.1/go.mod h1:4Y2THYYgCo5KFhCgVqdyxUmQp9SutWuFdZ74Wabedho=
+github.com/tekkamanendless/restapiclient v0.2.6 h1:2m+XecuZrgOJ/9WYUIy2wFTJVfYeVyWywU87N9ZNJNg=
+github.com/tekkamanendless/restapiclient v0.2.6/go.mod h1:ldakE0kXFtOKtPxSrWV73o3a4n6wPfrh2cY5kqe8TSg=
 github.com/tekkamanendless/restfulwrapper v0.2.0 h1:jsO5UNfxHlyrz3nKDHZSx0x8wHoY53xG/VBw+FSOIF4=
 github.com/tekkamanendless/restfulwrapper v0.2.0/go.mod h1:HyEfpup75rxPzV/H6aWNyu5xmS+u55UqLRgkdjCyTxE=
 github.com/tekkamanendless/sqlite v0.1.0 h1:99S8izgma/vNfW29dc5ATKa/yZylYtzAeGtzu/FhQ+0=
