@@ -12,29 +12,31 @@ import (
 
 // Client is the client.
 type Client struct {
-	client *restapiclient.Client
+	client restapiclient.Client
 }
 
 // New returns a new Client.
 func New(path string, options ...restapiclient.Option) *Client {
-	options = append(options, restapiclient.OptionErrorHandler(func(response *http.Response) error {
-		statusError := httperror.ErrorFromStatus(response.StatusCode)
-		finalError := statusError
-		{
-			var envelope RawEnvelope
-			err := json.NewDecoder(response.Body).Decode(&envelope)
-			if err != nil {
-				// Oh well.
-			} else {
-				if envelope.Message != "" {
-					finalError = fmt.Errorf("%w: %s", statusError, envelope.Message)
+	options = append(options,
+		restapiclient.OptionBaseURL(path),
+		restapiclient.OptionErrorHandler(func(response *http.Response) error {
+			statusError := httperror.ErrorFromStatus(response.StatusCode)
+			finalError := statusError
+			{
+				var envelope RawEnvelope
+				err := json.NewDecoder(response.Body).Decode(&envelope)
+				if err != nil {
+					// Oh well.
+				} else {
+					if envelope.Message != "" {
+						finalError = fmt.Errorf("%w: %s", statusError, envelope.Message)
+					}
 				}
 			}
-		}
-		return finalError
-	}))
+			return finalError
+		}))
 	return &Client{
-		client: restapiclient.New(path, options...),
+		client: restapiclient.New(options...),
 	}
 }
 

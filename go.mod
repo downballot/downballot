@@ -17,10 +17,11 @@ require (
 	github.com/tekkamanendless/go-mailer v0.1.1
 	github.com/tekkamanendless/gormslog v0.1.1
 	github.com/tekkamanendless/httperror v1.0.1
-	github.com/tekkamanendless/restapiclient v0.1.1
+	github.com/tekkamanendless/restapiclient v0.2.6
 	github.com/tekkamanendless/restfulwrapper v0.2.0
 	github.com/tekkamanendless/sqlite v0.1.0
 	golang.org/x/text v0.37.0
+	googlemaps.github.io/maps v1.7.0
 	gorm.io/gorm v1.31.1
 )
 
@@ -55,7 +56,6 @@ require (
 	golang.org/x/net v0.55.0 // indirect
 	golang.org/x/sys v0.45.0 // indirect
 	golang.org/x/time v0.5.0 // indirect
-	googlemaps.github.io/maps v1.7.0 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	modernc.org/libc v1.66.10 // indirect
