@@ -132,8 +132,8 @@ github.com/tekkamanendless/gormslog v0.1.1 h1:dxZxgp8eAEjYmsZkfkiwAeQagjsADM+ULX
 github.com/tekkamanendless/gormslog v0.1.1/go.mod h1:WgcjRHJx2jt10rbUM8iBRuF+k1raKK+JK1uRtCJ/nuE=
 github.com/tekkamanendless/httperror v1.0.1 h1:lKf7qlWcb6Khdxj8ZY3H2GdBX30+J1ACMNgb8jnNr8Y=
 github.com/tekkamanendless/httperror v1.0.1/go.mod h1:tYTDnOTP2Av5x3e2CUf9t671QPMIJvgS/8ErXGQ4pK0=
-github.com/tekkamanendless/restapiclient v0.2.6 h1:2m+XecuZrgOJ/9WYUIy2wFTJVfYeVyWywU87N9ZNJNg=
-github.com/tekkamanendless/restapiclient v0.2.6/go.mod h1:ldakE0kXFtOKtPxSrWV73o3a4n6wPfrh2cY5kqe8TSg=
+github.com/tekkamanendless/restapiclient v0.2.10 h1:P/MgmPm3JQhQSqv+5pD2yaKfu9I9/gZIXUJUT488iKA=
+github.com/tekkamanendless/restapiclient v0.2.10/go.mod h1:ldakE0kXFtOKtPxSrWV73o3a4n6wPfrh2cY5kqe8TSg=
 github.com/tekkamanendless/restfulwrapper v0.2.0 h1:jsO5UNfxHlyrz3nKDHZSx0x8wHoY53xG/VBw+FSOIF4=
 github.com/tekkamanendless/restfulwrapper v0.2.0/go.mod h1:HyEfpup75rxPzV/H6aWNyu5xmS+u55UqLRgkdjCyTxE=
 github.com/tekkamanendless/sqlite v0.1.0 h1:99S8izgma/vNfW29dc5ATKa/yZylYtzAeGtzu/FhQ+0=
